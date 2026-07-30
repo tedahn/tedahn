@@ -9,7 +9,6 @@ I'm also curious about what AI changes in software engineering. I build agent wo
 ## Projects and notes
 
 - [Open Agent Architectures](https://github.com/tedahn/open-agent-architectures): a community reference for real-world AI agent system design.
-- [Ditto Factory](https://github.com/tedahn/ditto-factory): my attempt to turn agent workflow ideas into an auditable platform that runs on Kubernetes.
 - [Dynamic Agent Skill Research](https://github.com/tedahn/dynamic-agents-research): a governed comparison of single-agent, static multi-agent, and dynamic multi-agent approaches.
 - [tedahn.com](https://tedahn.com/): my portfolio, resume, project demos, and longer architecture notes.
 
