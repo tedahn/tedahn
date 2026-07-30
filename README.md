@@ -1,10 +1,10 @@
 # Hi, I'm Ted.
 
-I'm a senior software engineer with 6+ years of experience. Most of my work is in event-driven backend systems, cloud infrastructure, and reliability. I've built a reactive communications platform that processed 1M SMS messages per hour and designed a patented vehicle-data pipeline that consolidated 3M+ records each day.
+I'm a software engineer. Most of my work is in event-driven backend systems, cloud infrastructure, and reliability.
 
-Programming is both my profession and my passion. I like the part of engineering where a messy problem becomes something people can actually use and trust. That usually takes me between backend code, architecture, infrastructure, and the way a team ships its work.
+Programming is both my profession and my passion. I like the part of engineering where a messy problem becomes a trusted product. That usually takes me between backend code, architecture, infrastructure, and the way a team ships its work.
 
-I'm also curious about what AI changes in software engineering. I build agent workflows, compare them with simpler approaches, and keep human review in the loop. When an idea doesn't hold up in a working system, I want that result to be visible too.
+I'm also curious about what AI changes in software engineering. I build agent workflows, compare them with simpler approaches, and think about what's coming next in the industry from my perspective.
 
 ## Projects and notes
 
