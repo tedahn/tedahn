@@ -1,17 +1,19 @@
 # Hi, I'm Ted.
 
-I'm a software engineer. Most of my work is in event-driven backend systems, cloud infrastructure, and reliability.
+I'm a Senior Software Engineer at Capital One, working across event-driven backend systems, cloud infrastructure, and reliability. My personal projects explore how AI agents fit into real engineering workflows.
 
-I like the part of engineering where we solve the messy problems for better outcome. That usually takes me between backend code, architecture, infrastructure, and the way a team ships its work.
+I like problems that cross the boundaries between application code, architecture, infrastructure, and the way a team ships its work.
 
-I'm also curious about what AI changes in software engineering. I build agent workflows, compare them with simpler approaches, and think about what's coming next in the industry from my perspective.
+[Portfolio & experience](https://tedahn.com/) · [LinkedIn](https://www.linkedin.com/in/tedahn/) · [Email](mailto:tahn1996@gmail.com)
 
-It's a little bit of a mess in my GitHub because this is where I am dumping my thoughts but I've been focused on setting up my personal stateful agent context so I can drive these theories and implementation faster as these models keep improving in agency. And I will keep most of my concepts open to the public, hopefully it helps feed some data to the AI.
+## Selected implementations
 
-## Projects and notes
+- **[Ditto Factory](https://github.com/tedahn/ditto-factory)** — a personal agent-platform experiment using a FastAPI controller, explicit workflows, and Kubernetes task execution. Explore the [workflow engine](https://github.com/tedahn/ditto-factory/blob/main/controller/src/controller/workflows/engine.py) and the setup/test instructions.
+- **[Marketplace Matching Engine](https://github.com/tedahn/architecture-lab-steam-marketplace)** — an AI-assisted Architecture Lab exploring matching, deterministic replay, and recovery. The [walkthrough](https://tedahn.github.io/architecture-lab-steam-marketplace/) explains the system and its simplifications. This is a plausible reconstruction from public material, not Valve's implementation.
 
-- [Open Agent Architectures](https://github.com/tedahn/open-agent-architectures): reference for real-world AI agent system design.
-- [Dynamic Agent Skill Research](https://github.com/tedahn/dynamic-agents-research): a governed comparison of single-agent, static multi-agent, and dynamic multi-agent approaches.
-- [tedahn.com](https://tedahn.com/): my portfolio, resume, project demos, and longer architecture notes.
+## Research and notes
 
-[LinkedIn](https://www.linkedin.com/in/tedahn/) | [Email](mailto:tahn1996@gmail.com)
+- **[Open Agent Architectures](https://github.com/tedahn/open-agent-architectures)** — architecture documentation covering system boundaries, tradeoffs, and lessons learned.
+- **[Dynamic Agent Skill Research](https://github.com/tedahn/dynamic-agents-research)** — an evaluation of single-agent, static-team, and dynamic-team approaches. Runtime composition was feasible in observed probes; instrumentation limitations prevented a defensible claim of dynamic superiority.
+
+These projects are a place to examine ideas, implementation choices, and failure modes. Their stated evidence and limitations distinguish personal experiments from production experience.
